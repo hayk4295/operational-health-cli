@@ -1,0 +1,8 @@
+{
+  "services": [
+    {"service": "customer-api", "tier": "critical", "max_age_seconds": 120},
+    {"service": "orders-db", "tier": "critical", "max_age_seconds": 120},
+    {"service": "report-worker", "tier": "supporting", "max_age_seconds": 600},
+    {"service": "search-cache", "tier": "supporting", "max_age_seconds": 180}
+  ]
+}

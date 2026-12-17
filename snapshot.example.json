@@ -1,0 +1,9 @@
+{
+  "observations": [
+    {"service": "customer-api", "observed_at": "2026-12-15T09:59:50Z", "status": "healthy"},
+    {"service": "orders-db", "observed_at": "2026-12-15T09:57:59Z", "status": "healthy"},
+    {"service": "orders-db", "observed_at": "2026-12-15T10:00:10Z", "status": "healthy"},
+    {"service": "report-worker", "observed_at": "2026-12-15T09:58:00Z", "status": "down"},
+    {"service": "search-cache", "observed_at": "2026-12-15T09:59:40Z", "status": "healthy"}
+  ]
+}
